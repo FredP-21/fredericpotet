@@ -60,7 +60,7 @@ Introduced AI tools and automation into Jira tasks, requirements and business ca
 - **Technical product judgement:** translate real-time data, metadata, governance, ML infrastructure and AI capabilities into dependable product requirements and workflows.
 - **Execution:** combine hands-on agent development, prototype testing, cross-functional delivery and iterative user feedback.
 - **Adoption and business outcomes:** lead lifecycle, enablement, product KPIs and measurable improvements for technical and non-technical users.
-- **Technical specialisation:** collaborate with AI/ML engineers and data scientists on retrieval implementation, RAG architecture, evaluation and model tuning. I bring product leadership and applied technical understanding rather than claiming to be a dedicated retrieval-algorithm or foundation-model researcher.
+- **Technical specialisation:** collaborate with AI/ML engineers and data scientists on retrieval implementation, RAG architecture, evaluation and model tuning. I bring product leadership and applied technical understanding.
 
 ## Wider differentiation
 
