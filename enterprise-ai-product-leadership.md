@@ -34,25 +34,33 @@ Personally developed an agent examining data-quality rule coverage in a GCP esta
 
 This is a measured **rule-coverage** improvement, not a claim of an equivalent increase in data accuracy.
 
-### Semantic data discovery — product development
+### Semantic data discovery — AI-enabled self-service
 
-Advanced metadata search and LLM-enabled data exploration to make enterprise data and documentation easier to find, interpret and use through natural language. Focused on usable experiences, contextual relevance, governance and adoption. Specific user adoption or retrieval-evaluation metrics are not asserted.
+Enabled AI product managers and non-SQL users to access data insight directly through natural-language discovery, reducing reliance on analyst tickets and the associated internal servicing cost. For suitable questions, an indicative move from **days of ticket turnaround to minutes of self-service** released an estimated **few analyst hours per month** for higher-value work.
 
-### Natural-language pipeline support — product proposition and cost opportunity
+These time and capacity figures are **directional estimates**, not a formal time-and-motion study or independently verified adoption metrics.
 
-Developed a proposition for governed natural-language support of data pipeline management, including real-time streaming datasets, with potential to replace expensive legacy workflows. **No realised licence savings are asserted**.
+### Natural-language pipeline support — licensing efficiency
 
-### Continuous compliance intelligence — agentic initiative
+Drove the migration of data-enablement operations from **Adobe Workspace** to a specialised agent over the enterprise data platform. Governed natural-language workflows for data and real-time streaming pipeline management and support enabled **significant reductions in licensing costs**, alongside simpler enablement operations.
 
-Shaped recurring analysis of catalogue records, data contracts, dormancy/expiry, privacy incidents and remediation evidence, aiming to move from a concentrated annual audit-preparation rush to continuous compliance visibility. This describes intended value, not a measured reduction in audit effort.
+The impact is described qualitatively; an exact savings figure is not disclosed.
 
-### Self-service reporting and presentations — workflow initiative
+### Continuous compliance intelligence — year-round assurance
 
-Explored natural-language setup of scheduled reports and recurring presentations for business teams, aiming to reduce repetitive weekly, monthly, quarterly and annual reporting by analysts and product managers. Benefits remain a proposition unless separately evidenced.
+Introduced routine compliance checks, continuous reporting and alert resolution across catalogue records, data contracts, dormancy/expiry, privacy incidents and remediation evidence, aligned with recommendations from Governance and Data Strategy product owners. Maintaining visibility and resolving exceptions throughout the year **significantly reduced peak pre-audit preparation activity** and lowered business risk associated with unresolved compliance issues.
 
-### AI-assisted product and analyst operations — applied practice
+These are qualitative operational outcomes; no audited reduction percentage is asserted.
 
-Introduced AI tools and automation into Jira tasks, requirements and business cases, recurring reporting, and contributions to GitHub pull requests alongside engineering. The focus is accountable human review and workflow usefulness, not automation for its own sake.
+### Self-service reporting and presentations — organisational communication
+
+Enabled natural-language scheduling of automated executive briefings, peer-to-peer insight sharing and specialised reports for stakeholders. Timely, consistent information improved leadership visibility, stakeholder awareness and cross-team collaboration while keeping recurring product-management and reporting effort low.
+
+This is a qualitative improvement in communication and organisational efficiency, not a quantified cost-saving claim.
+
+### AI-assisted product and analyst operations — Specs-Driven-Development alignment
+
+Introduced AI tools and automation into Jira tasks, requirements and business cases, recurring reporting, and contributions to GitHub pull requests alongside engineering. This enabled the analyst team to remain relevant and aligned with the strategic engineering evolution toward a **Specs-Driven-Development (SDD)** model. The focus remains useful specifications, collaboration and accountable human review rather than automation for its own sake.
 
 ## What I own and where I collaborate
 
