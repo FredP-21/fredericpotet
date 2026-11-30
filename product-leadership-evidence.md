@@ -58,6 +58,16 @@ Across Vix Technology, EVRYTHNG and Living PlanIT, contributed to prospect and s
 
 This describes product-led commercial support, not direct sales quota ownership or specific attributed revenues.
 
+## 09. Team leadership & product-function creation
+
+**0→1 product functions and multidisciplinary teams**
+
+At NBCU, managed product managers and technical analysts within a global streaming data and AI platform, aligning product priorities and technical analysis with business outcomes.
+
+At a maritime ERP company, established the product-management function, created an overseas product team and introduced consistent product practices for business analysts and product owners. At InfoSum, recruited product managers and technical product owners. As Head of Product at Living PlanIT, led smart-infrastructure platform product work; in maritime edge computing, led a 20+ person matrix team of developers, data scientists, hardware engineers and architects.
+
+This experience spans building product functions, hiring and leading teams, introducing effective operating models and coordinating delivery across scale-ups and global enterprises. The 20+ figure describes a multidisciplinary matrix team, not a direct-report count.
+
 ---
 
 [Professional profile](https://fredp-21.github.io/fredericpotet/) · [Maritime operational intelligence case studies](https://fredp-21.github.io/fredericpotet/maritime-operational-intelligence.html) · [LinkedIn](https://www.linkedin.com/in/potetfrederic/)
