@@ -36,11 +36,15 @@ This is a measured **rule-coverage** improvement, not a claim of an equivalent i
 
 ### Semantic data discovery — AI-enabled self-service
 
-Enabled AI product managers and non-SQL users to access data insight directly through natural-language discovery, reducing reliance on analyst tickets and the associated internal servicing cost. For suitable questions, an indicative move from **days of ticket turnaround to minutes of self-service** released an estimated **few analyst hours per month** for higher-value work.
+**Impact headline: Business data queries — days → minutes**
+
+Enabled AI product managers and non-SQL users to access data insight directly through natural-language discovery, reducing reliance on analyst tickets and the associated internal servicing cost. Data insight query by business users (e.g. AI PMs), turnaround shifted from days of waiting to minutes of self-service, It also released a few analyst hours per month for higher-value work.
 
 These time and capacity figures are **directional estimates**, not a formal time-and-motion study or independently verified adoption metrics.
 
 ### Natural-language pipeline support — licensing efficiency
+
+**Impact headline: Significant licensing-cost reduction**
 
 Drove the migration of data-enablement operations from **Adobe Workspace** to a specialised agent over the enterprise data platform. Governed natural-language workflows for data and real-time streaming pipeline management and support enabled **significant reductions in licensing costs**, alongside simpler enablement operations.
 
@@ -48,17 +52,23 @@ The impact is described qualitatively; an exact savings figure is not disclosed.
 
 ### Continuous compliance intelligence — year-round assurance
 
+**Impact headline: Year-round checks · Reduced audit peaks**
+
 Introduced routine compliance checks, continuous reporting and alert resolution across catalogue records, data contracts, dormancy/expiry, privacy incidents and remediation evidence, aligned with recommendations from Governance and Data Strategy product owners. Maintaining visibility and resolving exceptions throughout the year **significantly reduced peak pre-audit preparation activity** and lowered business risk associated with unresolved compliance issues.
 
 These are qualitative operational outcomes; no audited reduction percentage is asserted.
 
 ### Self-service reporting and presentations — organisational communication
 
+**Impact headline: Automated recurring briefings**
+
 Enabled natural-language scheduling of automated executive briefings, peer-to-peer insight sharing and specialised reports for stakeholders. Timely, consistent information improved leadership visibility, stakeholder awareness and cross-team collaboration while keeping recurring product-management and reporting effort low.
 
 This is a qualitative improvement in communication and organisational efficiency, not a quantified cost-saving claim.
 
 ### AI-assisted product and analyst operations — Specs-Driven-Development alignment
+
+**Impact headline: Analyst workflows aligned with SDD**
 
 Introduced AI tools and automation into Jira tasks, requirements and business cases, recurring reporting, and contributions to GitHub pull requests alongside engineering. This enabled the analyst team to remain relevant and aligned with the strategic engineering evolution toward a **Specs-Driven-Development (SDD)** model. The focus remains useful specifications, collaboration and accountable human review rather than automation for its own sake.
 
